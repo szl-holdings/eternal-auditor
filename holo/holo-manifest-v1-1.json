@@ -1,0 +1,21 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "static",
+  "static/index.html"
+ ],
+ "generated_utc": "2026-11-26T23:33:57Z",
+ "head": "198ac1f87d5a943e186321ce0234a60f887b3e10",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/eternal-auditor",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
