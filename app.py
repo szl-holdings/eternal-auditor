@@ -8,6 +8,11 @@ v2: full 64-hex HMAC signatures, state persisted to /data, restarts
 marked BROKEN-RESTARTED (never silent), cycle receipts chained to the
 previous receipt's sha256 and published to the chain.
 """
+
+# SZL Holo Space v2
+from szl_holo_space_v2 import install_streamlit_holo
+
+install_streamlit_holo(st)
 import hashlib, hmac, json, os, time, threading, urllib.request
 from pathlib import Path
 
