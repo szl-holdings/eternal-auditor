@@ -2,10 +2,23 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/eternal-auditor](https://huggingface.co/spaces/SZLHOLDINGS/eternal-auditor), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+Whether the repository is non-clinical and whether it accepts patient data or PHI are UNKNOWN; the excerpt states no such boundary. Each cycle reads the commit list of SZLHOLDINGS/frontier-54-runs, samples 40 public SZLHOLDINGS Spaces rather than private Spaces or the full catalog, and writes one JSON record to that dataset under officers/ only when a write token is configured.
+
 ## Run it
 
 - ```bash
 docker build -t eternal-auditor . && docker run -p 7860:7860 eternal-auditor
+## What this is NOT
+
+- It is not an estate-wide audit or sweep; it performs only the two stated checks.
+- It does not audit code, models, data, security, or the rest of the estate.
+- Its records are unverifiable logs, not receipts.
+- A missing AUDITOR_SECRET causes a fallback to a fixed default visible in app.py, so a signature made that way proves nothing about who wrote the record.
+- Its hash chain is not persistent and resets on every restart or rebuild.
+- Its hourly loop runs only while the Space is awake.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/eternal-auditor
 
